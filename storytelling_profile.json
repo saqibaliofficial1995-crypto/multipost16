@@ -14,5 +14,30 @@
   "watermark": "@dawngarrett",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in a cheerful, impressed, upbeat woman's voice with fun Shorts excitement celebrating an awesome senior moment:"
+  "style": "Read aloud in a cheerful, impressed, upbeat woman's voice with fun Shorts excitement celebrating an awesome senior moment:",
+  "visual": {
+    "style_label": "Punchy Coral Pop \u2022 Ubuntu Bold (Center-Lower)",
+    "caption_mode": "karaoke_pop",
+    "font_name": "Ubuntu",
+    "font_size": 58,
+    "primary_color": "&H00FFFFFF&",
+    "highlight_color": "&H007F7FFF&",
+    "outline_color": "&H00180018&",
+    "bold": true,
+    "italic": false,
+    "border_style": 1,
+    "outline": 6,
+    "shadow": 2,
+    "alignment": 2,
+    "margin_v": 560,
+    "margin_lr": 90,
+    "text_case": "title",
+    "words_per_chunk": 3,
+    "max_chars": 22,
+    "watermark": "@dawngarrett",
+    "wm_align": 7,
+    "wm_margin_v": 135,
+    "wm_margin_lr": 55,
+    "wm_size": 28
+  }
 }
