@@ -1231,6 +1231,20 @@
         "#seniorlife"
       ],
       "uploaded_at": "2026-12-11T21:30:41.907293+00:00"
+    },
+    "1uSxkMgULli7oh3zBTvIR6h30PKmSeQtD": {
+      "name": "usasenure (28).mp4",
+      "yt_id": "yBddoW5WUak",
+      "yt_url": "https://youtu.be/yBddoW5WUak",
+      "title": "This grandpa's shot left everyone speechless! #Shorts",
+      "topic": "Shuffleboard Challenge",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#shuffleboard",
+        "#viral"
+      ],
+      "uploaded_at": "2026-12-12T20:13:23.089831+00:00"
     }
   },
   "history": [
@@ -1849,6 +1863,13 @@
       "title": "She just broke the game! #Shorts",
       "topic": "Disc Golf",
       "timestamp": "2026-12-11T21:30:41.907314+00:00"
+    },
+    {
+      "drive_id": "1uSxkMgULli7oh3zBTvIR6h30PKmSeQtD",
+      "yt_id": "yBddoW5WUak",
+      "title": "This grandpa's shot left everyone speechless! #Shorts",
+      "topic": "Shuffleboard Challenge",
+      "timestamp": "2026-12-12T20:13:23.089848+00:00"
     }
   ]
 }
